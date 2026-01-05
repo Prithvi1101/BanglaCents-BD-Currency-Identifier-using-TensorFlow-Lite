@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">imageclassifierd</string>
+    <string name="classified_as">Classified as:</string>
+</resources>
